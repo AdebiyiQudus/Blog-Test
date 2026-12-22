@@ -61,3 +61,13 @@ function usePosts() {
 }
 
 export { PostProvider, usePosts };
+
+
+
+export function convertToEmoji (CountryCode) {
+  const codePoints = CountryCode
+    .toUpperCase()
+    .split('')
+    .map((char) => 127397 + char.charCodeAt(0));
+  return String.fromCodePoint(...codePoints);
+}
