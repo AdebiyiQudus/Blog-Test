@@ -1,7 +1,8 @@
 import { useState } from "react";
 
+// SlowComponent create an array with 100,000 words(elements) and renders them in a list. 
 function SlowComponent() {
-  // If this is too slow on your maching, reduce the `length`
+  // If this is too slow on your machine, reduce the `length`
   const words = Array.from({ length: 100_000 }, () => "WORD");
   return (
     <ul>
