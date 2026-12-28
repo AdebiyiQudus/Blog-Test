@@ -1,4 +1,5 @@
 // SlowComponent is designed to make rendering slow. Its purpose is to help you understand how React re-renders components and how to optimize performance.
+// SlowComponent is a component that generates 100,000 array / elements and creates an HTML list item (li) for each word in a list of 100,000 words.
 import { useState } from "react";
 
 // SlowComponent create an array with 100,000 words(elements) and renders them in a list. 
