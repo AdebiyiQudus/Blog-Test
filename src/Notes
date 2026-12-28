@@ -1,0 +1,2 @@
+// MEMOIZATION
+// Memoization is a technique that execute a pure function once, and save the result in the memory (cache) so that when the same function is called again with the same arguments, it returns the cached result instead of executing the function again. 
