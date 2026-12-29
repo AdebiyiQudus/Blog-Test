@@ -4,3 +4,8 @@
 // Memoization can be used to memoize components with memo, so that they only re-render when their props change. 
 // Memoization can also be used to memoize functions with useCallback, so that they only re-create when their dependencies change.
 // Memoization can also be used to memoize values or objects with useMemo, so that they only re-compute when their dependencies change.
+
+// MEMO FUNCTION
+// memo function is a higher order component that takes a component and returns a new component that only re-renders when its props change.
+// It is used to create a components that will not re-render when it's parent re-renders, as long as the props stay the same between renders. 
+// memo function is also mostly used when components is heavy (slow rendering) and re-rendering is not needed when props are the same.
