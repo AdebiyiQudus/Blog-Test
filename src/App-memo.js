@@ -73,7 +73,7 @@ function Header({
   onClearPosts, 
   searchQuery, 
   setSearchQuery }) {
-    
+
   return (
     <header>
       <h1>
@@ -128,6 +128,7 @@ function FormAddPost({ onAddPost }) {
 
   const handleSubmit = function (e) {
     e.preventDefault();
+    
     if (!body || !title) return;
     onAddPost({ title, body });
     setTitle("");
