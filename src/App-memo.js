@@ -68,7 +68,8 @@ function App() {
   );
 }
 
-function Header({ posts, onClearPosts, searchQuery, setSearchQuery }) {
+function Header({ 
+  posts, onClearPosts, searchQuery, setSearchQuery }) {
   return (
     <header>
       <h1>
