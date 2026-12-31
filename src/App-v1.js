@@ -28,6 +28,7 @@ function App() {
   const searchedPosts =
     searchQuery.length > 0
       ? posts.filter((post) =>
+        
           `${post.title} ${post.body}`
             .toLowerCase()
 // Check if the search query is included in the title or body of the post. if yes return true else return false
