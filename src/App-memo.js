@@ -161,7 +161,7 @@ function Archive({ show }) {
     Array.from({ length: 10000 }, () => createRandomPost())
   );
 
-  const [showArchive, setShowArchive] = useState(true);
+  const [showArchive, setShowArchive] = useState(show);
 
   return (
     <aside>
