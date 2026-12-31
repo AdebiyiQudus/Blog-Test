@@ -69,7 +69,8 @@ function App() {
 }
 
 function Header({ 
-  posts, onClearPosts, searchQuery, setSearchQuery }) {
+  posts, 
+  onClearPosts, searchQuery, setSearchQuery }) {
   return (
     <header>
       <h1>
