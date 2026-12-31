@@ -167,7 +167,8 @@ const Archive = memo(function Archive({ archiveOptions }) {
     Array.from({ length: 10000 }, () => createRandomPost())
   );
 
-  const [showArchive, setShowArchive] = useState(archiveOptions.show);
+  const [showArchive, setShowArchive] = 
+  useState(archiveOptions.show);
 
   return (
     <aside>
