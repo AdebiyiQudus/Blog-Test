@@ -1,6 +1,5 @@
-import { useEffect, useState } from "react";
+import { useEffect, useState, memo } from "react";
 import { faker } from "@faker-js/faker";
-import { memo } from "react";
 
 function createRandomPost() {
   return {
