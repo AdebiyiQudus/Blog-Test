@@ -128,7 +128,7 @@ function FormAddPost({ onAddPost }) {
 
   const handleSubmit = function (e) {
     e.preventDefault();
-    
+
     if (!body || !title) return;
     onAddPost({ title, body });
     setTitle("");
@@ -182,19 +182,19 @@ const Archive = memo(function Archive({ archiveOptions }) {
         {showArchive ? "Hide archive posts" : "Show archive posts"}
       </button>
 
-      {showArchive && (
-        <ul>
-          {posts.map((post, i) => (
-            <li key={i}>
-              <p>
-                <strong>{post.title}:</strong> {post.body}
-              </p>
-              {/* <button onClick={() => onAddPost(post)}>Add as new post</button> */}
-            </li>
-          ))}
-        </ul>
-      )}
-    </aside>
+{showArchive && (
+  <ul>
+  {posts.map((post, i) => (
+    <li key={i}>
+      <p>
+        <strong>{post.title}:</strong> {post.body}
+      </p>
+      {/* <button onClick={() => onAddPost(post)}>Add as new post</button> */}
+    </li>
+    ))}
+  </ul>
+  )}
+</aside>
 );
 })
 
